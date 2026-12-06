@@ -4,6 +4,7 @@
     imports = [
 		../../home/gtk.nix
 		../../home/inputrc.nix
+		../../home/hex.nix
 	];
 
     home = {

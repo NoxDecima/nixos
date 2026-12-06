@@ -115,6 +115,9 @@ hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))
 -- Voice recording trigger
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd("voxd --trigger-record"))
 
+-- Hex dictation (trial alongside voxd): press to start, press again to stop
+hl.bind(mainMod .. " + D", hl.dsp.exec_cmd("hex dictation toggle"))
+
 -- Clipboard history
 hl.bind(mainMod .. " + V", hl.dsp.exec_cmd("cliphist list | wofi --dmenu | cliphist decode | wl-copy"))
 
