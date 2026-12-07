@@ -1,5 +1,5 @@
 # Hex local-first voice dictation (https://anoma.ly/hex/)
-# Hyprland needs an explicit bind (SUPER+D in hypr-config/keybinds.lua); the
+# Hyprland needs an explicit bind (SUPER+R in hypr-config/keybinds.lua); the
 # shortcut set in Hex's settings is ignored.
 # Autostart: the module's `autostart` hangs the service off
 # graphical-session.target, which never activates here (no UWSM), so

@@ -11,7 +11,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 		claude-code.url = "github:sadjow/claude-code-nix";
-		voxd.url = "path:./flakes/voxd";
 		hex = {
 			url = "github:anomalyco/hex";
 			inputs.home-manager.follows = "home-manager";
