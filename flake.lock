@@ -27,11 +27,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1796591909,
-        "narHash": "sha256-AH6OLN28BCYBzgqNI28qBjc55PahPuyOEvoKYcl2uNY=",
+        "lastModified": 1797437338,
+        "narHash": "sha256-q1Zoa4Ukdl3BiuXUj3frXH70r5a94DMmdpUAFBXxnNA=",
         "owner": "anomalyco",
         "repo": "hex",
-        "rev": "45ae4612f3d34b67ee81744c0e331bb43a25a3f2",
+        "rev": "b8c538f81349583cc2b8ccc72a35692011a74c99",
         "type": "github"
       },
       "original": {
