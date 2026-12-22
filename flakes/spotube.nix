@@ -35,7 +35,7 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "spotube";
-  version = "6.0.0";
+  version = "6.2.0";
 
   src = finalAttrs.passthru.sources.${stdenv.hostPlatform.system};
 
@@ -60,12 +60,14 @@ stdenv.mkDerivation (finalAttrs: {
     glib-networking
     gtk3
     libGL
+    libsoup_3
     libx11
     libxext
     libxi
     libxrender
     libxtst
     (lib.getLib stdenv.cc.cc)
+    webkitgtk_4_1 # libnucleus_webview.so (bundled since 6.2)
     zlib
   ];
 
@@ -126,15 +128,15 @@ stdenv.mkDerivation (finalAttrs: {
     {
       "aarch64-linux" = fetchArtifact {
         suffix = "linux-aarch64.deb";
-        hash = "sha256:0m1zdj1s6ay2p45hv764jhvkyn2zj8cx89gp69x7z69hqx144n83";
+        hash = "sha256:1yvk7bbj0r6shiw0y45s60bal6xdv01fm1qy7yn8jif7p5rsg61h";
       };
       "x86_64-linux" = fetchArtifact {
         suffix = "linux-x86_64.deb";
-        hash = "sha256:0kxk2ds28ywan21lmjv7mfrx9lifdwlc0i3lnn98javm3k5pnlq9";
+        hash = "sha256:0ng90bwik0rrxazll345xi7pcy7vip3z9r72kghqp6jpmd8bznwd";
       };
       "aarch64-darwin" = fetchArtifact {
         suffix = "macos-apple-silicon.dmg";
-        hash = "sha256:1ls5s89cdnyyykidfb4520vd0f9y5w11q7dgcgdayq0c19mdwq74";
+        hash = "sha256:1wsk5g70cwn3h3rqnyc2rmrhi5n6zijz4kigznnnwby3ph5l6kgs";
       };
     };
 
